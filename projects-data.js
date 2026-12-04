@@ -451,7 +451,15 @@ window.PORTFOLIO_PROJECTS = [
         "text": "",
         "by": ""
       },
-      "gallery": [],
+      "gallery": [
+        {
+          "label": "",
+          "caption": "",
+          "image": "images/ss-handmade-match-cut-1920x1080.mp4",
+          "a": "#EFE3C8",
+          "b": "#D9BE8A"
+        }
+      ],
       "brief": {
         "lead": "SS Handmade had just started selling, mostly to friends and through word of mouth",
         "text": "Those sales worked because people knew the maker. A website would put the bags in front of strangers who don't.\n\nThe owner gave me an open slate. There was no defined brief, so I shaped the direction and requirements myself.\n\nThe website needed to:\n\nMake a brand-new studio look credible.\nShow the bags clearly.\nTell the handmade story.\n\nThe owner asked for one thing up front: the site should be product first, because the studio had very few product reviews to lean on.\n\nScope: logo, five pages (Home, Shop, Product, Our Story, Contact), desktop and mobile layouts, and a React build."

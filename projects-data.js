@@ -1,6 +1,6 @@
 /* Portfolio data. Edit with admin.html, or by hand.
    Keep the two assignments below; the site reads them on every page.
-   Generated 2026-11-20. */
+   Generated 2026-12-04. */
 window.PORTFOLIO_CATEGORIES = [
   {
     "id": "brand",
@@ -237,9 +237,9 @@ window.PORTFOLIO_PROJECTS = [
     "summary": "Creating a distinctive identity and a structured digital experience for a running club that brings athletes together through training, performance, and community.",
     "tags": [],
     "cats": [
-      "brand",
       "logo-design",
-      "web"
+      "web",
+      "brand"
     ],
     "colors": {
       "a": "#E9C46A",
@@ -404,6 +404,89 @@ window.PORTFOLIO_PROJECTS = [
           "text": "Worked directly with developers, reviewed implementation, addressed UI inconsistencies, and supported the website through its final launch."
         }
       ],
+      "closing": {
+        "text": "",
+        "ctaLabel": "",
+        "ctaUrl": ""
+      }
+    }
+  },
+  {
+    "id": "ss-handmade",
+    "client": "SS Handmade",
+    "title": "SS Handmade",
+    "industry": "",
+    "year": "2026",
+    "summary": "",
+    "tags": [],
+    "cats": [],
+    "colors": {
+      "a": "#E9C46A",
+      "b": "#8A4B25",
+      "base": "#1E1A14"
+    },
+    "image": "images/ss-preview-image.png",
+    "featured": false,
+    "case": {
+      "enabled": false,
+      "role": "",
+      "sub": "",
+      "badge": "",
+      "liveLabel": "",
+      "liveUrl": "",
+      "quote": {
+        "text": "",
+        "by": ""
+      },
+      "gallery": [],
+      "brief": {
+        "lead": "",
+        "text": ""
+      },
+      "process": {
+        "blocks": []
+      },
+      "challenge": {
+        "text": "",
+        "image": "",
+        "caption": ""
+      },
+      "stats": [],
+      "questions": [],
+      "insights": [],
+      "identity": {
+        "text": "",
+        "image": "",
+        "caption": ""
+      },
+      "identityExtras": [],
+      "website": {
+        "intro": ""
+      },
+      "slides": [
+        {
+          "image": "images/ss_page-0001.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/ss_page-0002.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/ss_page-0003.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/ss_page-0004.jpg",
+          "caption": ""
+        }
+      ],
+      "campaign": {
+        "intro": "",
+        "caption": ""
+      },
+      "posts": [],
+      "outcomes": [],
       "closing": {
         "text": "",
         "ctaLabel": "",

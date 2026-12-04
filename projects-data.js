@@ -434,39 +434,82 @@ window.PORTFOLIO_PROJECTS = [
       "logo-design"
     ],
     "colors": {
-      "a": "#E9C46A",
-      "b": "#8A4B25",
+      "a": "#00ff91",
+      "b": "#003975",
       "base": "#1E1A14"
     },
     "image": "images/ss-preview-image.png",
     "featured": false,
     "case": {
-      "enabled": false,
-      "role": "",
-      "sub": "",
+      "enabled": true,
+      "role": "Designer & Developer (solo)",
+      "sub": "SS Handmade is a new studio making handbags for women by hand. I designed and built its first website, turning a business that sold through friends and word of mouth into an online shop that strangers can trust and order from.",
       "badge": "",
       "liveLabel": "",
-      "liveUrl": "",
+      "liveUrl": "https://user-known.github.io/ss-handmade/",
       "quote": {
         "text": "",
         "by": ""
       },
       "gallery": [],
       "brief": {
-        "lead": "",
-        "text": ""
+        "lead": "SS Handmade had just started selling, mostly to friends and through word of mouth",
+        "text": "Those sales worked because people knew the maker. A website would put the bags in front of strangers who don't.\n\nThe owner gave me an open slate. There was no defined brief, so I shaped the direction and requirements myself.\n\nThe website needed to:\n\nMake a brand-new studio look credible.\nShow the bags clearly.\nTell the handmade story.\n\nThe owner asked for one thing up front: the site should be product first, because the studio had very few product reviews to lean on.\n\nScope: logo, five pages (Home, Shop, Product, Our Story, Contact), desktop and mobile layouts, and a React build."
       },
       "process": {
-        "blocks": []
+        "blocks": [
+          {
+            "heading": "01. Defining the direction",
+            "text": "With no brief, I started by deciding what the site had to prove. Strangers needed to see the product, understand how it is made, and know how to order. Everything else came second."
+          },
+          {
+            "heading": "02. A handmade identity",
+            "text": "The brand needed a mark before the site could take shape. I explored around 10 logo concepts and landed on hand-drawn lettering in a stitched-line style, so the identity reflects how the bags are actually made."
+          },
+          {
+            "heading": "03. Leading with the best seller",
+            "text": "I used a large, single-product hero, a pattern I adapted from a reference site I studied. The bag in the hero is the studio's best-selling product, so the first thing visitors see is the bag people already buy."
+          },
+          {
+            "heading": "04. Designing ordering around a conversation",
+            "text": "Every bag is made to order, and each order needs a conversation about colour and delivery date. A cart and checkout would have hidden that step, so I recommended ordering through WhatsApp and Instagram instead.\n\nEach \"Order now\" button opens WhatsApp with a message already written for that bag, such as \"I'd like to order the Everyday Tote in Sand.\" The customer doesn't have to work out what to say."
+          },
+          {
+            "heading": "05. Structuring the shop",
+            "text": "The shop categories follow the owner's product range: Totes, Slings, Clutches and Mini bags. On the home page, each one is introduced by how it's used, such as Everyday Totes or Hands-free Slings, so visitors can find a bag by occasion."
+          },
+          {
+            "heading": "06. Building it",
+            "text": "I built the site in React, with a fully responsive layout that stacks into a single column on mobile."
+          }
+        ]
       },
       "challenge": {
-        "text": "",
+        "text": "The hardest part was making a brand-new studio look credible to strangers.\n\nWord of mouth works on personal trust. Online, visitors have never met the maker, and the studio had very few reviews to show. Social proof couldn't carry the trust, so the site had to earn it another way.\n\nI designed a set of sections to make up for the missing reviews:\n\nPacked by hand. How each bag is wrapped, boxed and tracked on WhatsApp.\nSlow & sturdy. Cut by hand, small batches, colour on request.\n100% Handmade. One pair of hands, no factory lines.\nFAQ. How ordering works, including that price and delivery date are confirmed before work starts.\n\nInstead of telling visitors to trust the studio, these sections show them what happens after they order.",
         "image": "",
         "caption": ""
       },
       "stats": [],
-      "questions": [],
-      "insights": [],
+      "questions": [
+        "The owner's sales. Knowing which bag sold best decided what leads the home page.",
+        "The business model. Made-to-order bags pointed to a conversation-based ordering flow rather than a checkout.",
+        "Reference analysis. I studied a product-led reference site and adapted its single-product hero for SS Handmade's own brand.",
+        "The trust gap. With few reviews available, I looked for trust signals the studio could genuinely offer: the making process, the packing, and a clear ordering promise."
+      ],
+      "insights": [
+        {
+          "title": "3 weeks ",
+          "quote": "From a blank brief to a built site"
+        },
+        {
+          "title": "10",
+          "quote": "Logo concepts explored"
+        },
+        {
+          "title": "5",
+          "quote": "Pages designed and built"
+        }
+      ],
       "identity": {
         "text": "",
         "image": "",
@@ -499,11 +542,28 @@ window.PORTFOLIO_PROJECTS = [
         "caption": ""
       },
       "posts": [],
-      "outcomes": [],
+      "outcomes": [
+        {
+          "title": "Product-First Home",
+          "text": "A home page led by the studio's best-selling bag, with ordering one tap away."
+        },
+        {
+          "title": "Conversation-Based Ordering",
+          "text": "A WhatsApp ordering flow with pre-written messages for every bag, built for made-to-order products."
+        },
+        {
+          "title": "Trust Without Reviews",
+          "text": "Process, packing and FAQ sections that reassure first-time buyers in place of social proof."
+        },
+        {
+          "title": "Handmade Identity",
+          "text": "A hand-drawn, stitched-line logo that connects the brand to the craft."
+        }
+      ],
       "closing": {
-        "text": "",
-        "ctaLabel": "",
-        "ctaUrl": ""
+        "text": "This project taught me to design around the trust a business already has and fill the gaps it doesn't. When reviews weren't available, showing the process became the most honest way to build confidence.",
+        "ctaLabel": "Visit Site",
+        "ctaUrl": "https://user-known.github.io/ss-handmade/"
       }
     }
   }

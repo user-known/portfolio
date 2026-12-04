@@ -448,7 +448,7 @@ window.PORTFOLIO_PROJECTS = [
       "liveLabel": "",
       "liveUrl": "https://user-known.github.io/ss-handmade/",
       "quote": {
-        "text": "",
+        "text": "A product-first website for a handmade studio with few reviews, where every bag leads straight into a WhatsApp conversation to order.",
         "by": ""
       },
       "gallery": [

@@ -34,7 +34,8 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "cats": [
       "brand",
-      "logo-design"
+      "logo-design",
+      "web"
     ],
     "colors": {
       "a": "#ff0000",
@@ -235,7 +236,11 @@ window.PORTFOLIO_PROJECTS = [
     "industry": "Sports & Fitness",
     "year": "2026",
     "summary": "Creating a distinctive identity and a structured digital experience for a running club that brings athletes together through training, performance, and community.",
-    "tags": [],
+    "tags": [
+      "Brand identity",
+      "Logo design",
+      "Web visuals"
+    ],
     "cats": [
       "logo-design",
       "web",
@@ -414,12 +419,20 @@ window.PORTFOLIO_PROJECTS = [
   {
     "id": "ss-handmade",
     "client": "SS Handmade",
-    "title": "SS Handmade",
-    "industry": "",
+    "title": "SS Handmade · Fashion Accessories",
+    "industry": "Fashion accessories",
     "year": "2026",
-    "summary": "",
-    "tags": [],
-    "cats": [],
+    "summary": "SS Handmade is a new studio making handbags for women by hand. I designed and built its first website, turning a business that sold through friends and word of mouth into an online shop that strangers can trust and order from.",
+    "tags": [
+      "Brand identity",
+      "Logo design",
+      "Web visuals"
+    ],
+    "cats": [
+      "brand",
+      "web",
+      "logo-design"
+    ],
     "colors": {
       "a": "#E9C46A",
       "b": "#8A4B25",

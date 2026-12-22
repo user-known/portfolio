@@ -604,6 +604,10 @@ window.PORTFOLIO_PROJECTS = [
         {
           "label": "What I made",
           "text": "A logo and brand guide, and a responsive website covering programmes, membership, the app and a gallery."
+        },
+        {
+          "label": "Status",
+          "text": "The website is live with temporary content. The final text, prices and figures are under review."
         }
       ],
       "brief": {

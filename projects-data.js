@@ -60,8 +60,8 @@ window.PORTFOLIO_PROJECTS = [
       "gallery": [
         {
           "label": "",
-          "caption": "Today, a live run and the squad. All names, figures and routes are sample data.",
-          "image": "images/ottam-app-case-cover.jpg",
+          "caption": "What the app is for, told through one morning run. All names, figures and routes are sample data. The voiceover is AI-generated.",
+          "image": "images/ottam-app-product-video-1920x1080.mp4",
           "a": "#EFE3C8",
           "b": "#D9BE8A"
         }

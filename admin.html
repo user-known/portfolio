@@ -635,7 +635,7 @@ figcaption, .cap { margin-top: 10px; font-size: 12px; color: var(--faint); }
   <div class="nav-menu" id="primaryMenu">
     <div class="links">
       <i class="indicator" aria-hidden="true"></i>
-      <a class="link" href="index.html#work">Work</a>
+      <a class="link" href="projects.html">Work</a>
       <a class="link" href="about.html">About</a>
     </div>
     <div class="nav-actions">
@@ -1873,7 +1873,7 @@ window.PORTFOLIO_PROJECTS = [
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
   function slug(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
   function defaultCase() {
-    return { enabled: false, role: "", sub: "", badge: "", liveLabel: "", liveUrl: "", quote: { text: "", by: "" }, gallery: [], brief: { lead: "", text: "" },
+    return { enabled: false, role: "", sub: "", badge: "", liveLabel: "", liveUrl: "", quote: { text: "", by: "" }, gallery: [], summary: [], brief: { lead: "", text: "" },
       process: { blocks: [] }, challenge: { text: "", image: "", caption: "" }, stats: [], questions: [], insights: [],
       identity: { text: "", image: "", caption: "" }, identityExtras: [], website: { intro: "" }, slides: [], campaign: { intro: "", caption: "" }, posts: [],
       outcomes: [], closing: { text: "", ctaLabel: "", ctaUrl: "" } };
@@ -2173,10 +2173,13 @@ window.PORTFOLIO_PROJECTS = [
     { key: "gallery", type: "list", title: "Overview: image tabs", item: "Tab", note: "Upload an image or an MP4/WebM video. Videos autoplay muted and loop. One item shows on its own; two or more become a tabbed slideshow.", fields: [
       { k: "label", l: "Tab label", ph: "Logo" }, { k: "caption", l: "Caption", ph: "What this shows" }, { k: "image", l: "Image or video", t: "media", ph: "images/example.mp4" },
       { k: "a", l: "Fallback colour (light)", t: "color", def: "#E8EBF4" }, { k: "b", l: "Fallback colour (dark)", t: "color", def: "#D3DBEE" } ] },
+    { key: "summary", type: "list", title: "At a glance", item: "Row", note: "A 20-second summary, shown first on the page.", fields: [
+      { k: "label", l: "Label", ph: "Problem" }, { k: "text", l: "Text", t: "textarea" } ] },
     { key: "brief", type: "object", title: "The brief", fields: [
       { k: "lead", l: "The brief in one sentence", ph: "The brief: ..." }, { k: "text", l: "More detail", t: "textarea", h: "Blank line = new paragraph" } ] },
     { key: "process.blocks", type: "list", title: "Process", item: "Section", fields: [
-      { k: "heading", l: "Heading (H3)" }, { k: "text", l: "Text", t: "textarea" } ] },
+      { k: "heading", l: "Heading (H3)" }, { k: "text", l: "Text", t: "textarea" }, IMG, { k: "caption", l: "Image caption" },
+      { k: "todo", l: "Draft note", t: "textarea", h: "Shown in previews only, never on the live page" } ] },
     { key: "challenge", type: "object", title: "The challenge", fields: [
       { k: "text", l: "The challenge", t: "textarea" }, IMG, { k: "caption", l: "Image caption" } ] },
     { key: "stats", type: "list", title: "Research: numbers", item: "Number", note: "Numbers count up when scrolled into view.", fields: [

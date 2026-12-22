@@ -261,8 +261,17 @@ footer .btn-row { justify-content: center; }
 .lead { font-size: 1.12rem; font-weight: 500; line-height: 1.4; margin: 28px 0 12px; }
 .card { background: var(--card); border-radius: 18px; box-shadow: var(--shadow); padding: 12px; }
 .card.pad { padding: 20px 22px; }
+.glance { margin: 0; padding: 6px 22px; }
+.glance div { display: grid; grid-template-columns: 130px 1fr; gap: 18px; padding: 16px 0; }
+.glance div + div { border-top: 1px solid var(--line); }
+.glance dt { font-size: 13px; color: var(--muted); }
+.glance dd { margin: 0; font-size: 15px; line-height: 1.55; }
+@media (max-width: 600px) { .glance div { grid-template-columns: 1fr; gap: 4px; } }
+.prose h3 ~ figure { margin: 20px 0 28px; }
+.todo { margin: 0 0 20px; padding: 14px 18px; border: 1.5px dashed #C77700; border-radius: 12px; font-size: 14px; line-height: 1.55; }
+.todo b { display: block; margin-bottom: 2px; font-weight: 600; }
 figure { margin: 0 0 20px; }
-figcaption, .cap { margin-top: 10px; font-size: 12px; color: var(--faint); }
+figcaption, .cap { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .card + .cap, figure .cap { margin-top: 10px; }
 .quote-card { display: grid; grid-template-columns: 34px 1fr; gap: 6px; padding: 22px; }
 .quote-card .q, .insight .q { font-size: 44px; line-height: .8; color: var(--faint); opacity: .6; font-family: Georgia, serif; }
@@ -563,7 +572,7 @@ figcaption, .cap { margin-top: 10px; font-size: 12px; color: var(--faint); }
   <div class="nav-menu" id="primaryMenu">
     <div class="links">
       <i class="indicator" aria-hidden="true"></i>
-      <a class="link active" href="index.html#work">Work</a>
+      <a class="link active" href="projects.html">Work</a>
       <a class="link" href="about.html">About</a>
     </div>
     <div class="nav-actions">
@@ -1167,9 +1176,14 @@ window.PORTFOLIO_PROJECTS = [
         }
         secs.push({ id: "overview", label: "Overview", cls: "sec", html: h });
       }
+      var sm = arr(c.summary).filter(function (x) { return x && txt(x.text); });
+      if (sm.length) secs.unshift({ id: "summary", label: "Summary", cls: "sec", html: '<h2 data-reveal>At a glance</h2><dl class="card glance" data-reveal>' + sm.map(function (x) { return "<div><dt>" + esc(x.label || "") + "</dt><dd>" + esc(x.text) + "</dd></div>"; }).join("") + "</dl>" });
       var br = c.brief || {};
       if (txt(br.lead) || txt(br.text)) secs.push({ id: "brief", label: "The brief", cls: "sec prose", html: (txt(br.lead) ? '<p class="lead" data-reveal>' + esc(br.lead) + "</p>" : "") + paras(br.text) });
-      var pr = c.process || {}, processBlocks = arr(pr.blocks).filter(function (b) { return b && (txt(b.heading) || txt(b.text)); });
+      /* Draft notes (todo) only show on a local copy or in the admin preview, never on the live site. */
+      var showTodo = preview || location.protocol === "file:" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+      var todoNote = function (t) { return showTodo && txt(t) ? '<div class="todo"><b>To add</b>' + esc(t) + "</div>" : ""; };
+      var pr = c.process || {}, processBlocks = arr(pr.blocks).filter(function (b) { return b && (txt(b.text) || txt(b.image) || (txt(b.todo) ? showTodo : txt(b.heading))); });
       if (!processBlocks.length && txt(pr.intro)) {
         processBlocks = String(pr.intro).split(/\n(?=\d{2}\.\s+)/).map(function (section) {
           var text = section.trim(), firstLineEnd = text.indexOf("\n");
@@ -1179,7 +1193,7 @@ window.PORTFOLIO_PROJECTS = [
         });
       }
       var processHtml = processBlocks.map(function (b) {
-        return (txt(b.heading) ? '<h3 data-reveal>' + esc(b.heading) + "</h3>" : "") + paras(b.text);
+        return (txt(b.heading) ? '<h3 data-reveal>' + esc(b.heading) + "</h3>" : "") + paras(b.text) + shot(b.image, b.caption) + todoNote(b.todo);
       }).join("");
       if (!processHtml && txt(pr.intro)) processHtml = paras(pr.intro);
       if (processHtml) secs.push({ id: "process", label: "Process", cls: "sec prose", html: '<h2 data-reveal>Process</h2>' + processHtml });
@@ -1206,12 +1220,16 @@ window.PORTFOLIO_PROJECTS = [
       var wb = c.website || {}, sl = arr(c.slides).filter(function (x) { return x && txt(x.image); });
       if (txt(wb.intro) || sl.length) {
         var wh = "<h2 data-reveal>Identity</h2>";
-        if (sl.length === 1) wh += shot(sl[0].image, sl[0].caption);
-        else if (sl.length > 1) wh += '<div class="slider" id="slider" data-reveal><div class="slider-view" tabindex="0" aria-label="Website visuals"><div class="slider-track">' +
+        /* Slides with their own text read as stacked sections; image-only slides stay a slider. */
+        if (sl.some(function (x) { return txt(x.text); })) wh += sl.map(function (x) {
+          return (txt(x.heading) ? "<h3 data-reveal>" + esc(x.heading) + "</h3>" : "") + paras(x.text) + shot(x.image, x.caption);
+        }).join("");
+        else if (sl.length === 1) wh += shot(sl[0].image, sl[0].caption);
+        else if (sl.length > 1) wh += '<div class="slider" id="slider" data-reveal><div class="slider-view" tabindex="0" aria-label="Identity"><div class="slider-track">' +
           sl.map(function (x) { return '<figure class="slide"><div class="card">' + framed(x.image, "", "", "", x.caption) + "</div>" + (txt(x.caption) ? "<figcaption>" + esc(x.caption) + "</figcaption>" : "") + "</figure>"; }).join("") +
           '</div></div><div class="slider-ctl"><button class="prev" type="button" aria-label="Previous">' + svgi("i-left") + '</button><button class="next-btn primary" type="button" aria-label="Next">' + svgi("i-right") +
           '</button><span class="count">01 / 01</span><span class="bar"><i></i></span></div></div>';
-        secs.push({ id: "website", label: "Website", cls: "sec prose", html: wh });
+        secs.push({ id: "website", label: "Identity", cls: "sec prose", html: wh });
       }
       var cp = c.campaign || {}, po = arr(c.posts).filter(function (x) { return x && txt(x.image); });
       if (txt(cp.intro) || po.length) secs.push({ id: "campaign", label: "Campaign", cls: "sec prose", html: "<h2 data-reveal>Social and campaign creatives</h2>" + paras(cp.intro) +

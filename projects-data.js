@@ -59,14 +59,7 @@ window.PORTFOLIO_PROJECTS = [
       },
       "gallery": [
         {
-          "label": "Screens",
-          "caption": "Home, search results and a doctor's profile. All names, prices and reviews are sample data.",
-          "image": "images/osvela-case-screens.png",
-          "a": "#E8F1EF",
-          "b": "#CFE0DC"
-        },
-        {
-          "label": "Logo",
+          "label": "",
           "caption": "The Osvela logo, its colour versions and the app icon.",
           "image": "images/osvela-case-logo.png",
           "a": "#E8F1EF",
@@ -119,7 +112,7 @@ window.PORTFOLIO_PROJECTS = [
             "heading": "04. Showing trust before asking for a decision",
             "text": "The home screen puts the next visit first, then offers a clinic or video visit. Search accepts a symptom such as \"knee pain\", not only a speciality.\n\nOn the profile, the licence check sits above the description, because it matters more than how a doctor describes themselves.",
             "image": "images/osvela-case-screens.png",
-            "caption": "Home, search results and profile."
+            "caption": "Home, search results and profile. All names, prices and reviews are sample data."
           },
           {
             "heading": "05. Removing surprises from payment",
@@ -199,8 +192,8 @@ window.PORTFOLIO_PROJECTS = [
       ],
       "closing": {
         "text": "This project taught me that the screens nobody wants to see deserve the most care. A failed payment is a small error in most apps, but here it can mean missing a doctor.\n\nNext, I would test the booking flow with five people, starting with the payment failure and lost connection screens.",
-        "ctaLabel": "",
-        "ctaUrl": ""
+        "ctaLabel": "View in Figma",
+        "ctaUrl": "https://www.figma.com/design/hdvmU3dZCOnuWMVmIOvBLQ/Osvela?node-id=9-2"
       }
     }
   },

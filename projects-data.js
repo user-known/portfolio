@@ -1083,8 +1083,8 @@ window.PORTFOLIO_PROJECTS = [
       ],
       "closing": {
         "text": "This project strengthened how I balance client expectations with design rationale, and explain my decisions clearly.\n\nNext, I would measure how many visitors start an enquiry, and whether those enquiries are for design work rather than construction alone.",
-        "ctaLabel": "Visit the Site",
-        "ctaUrl": ""
+        "ctaLabel": "View concept",
+        "ctaUrl": "https://user-known.github.io/acme-interiors-site/index.html"
       }
     }
   }

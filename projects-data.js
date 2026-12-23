@@ -25,6 +25,186 @@ window.PORTFOLIO_CATEGORIES = [
 ];
 window.PORTFOLIO_PROJECTS = [
   {
+    "id": "osvela",
+    "client": "Osvela",
+    "title": "Booking a doctor, even when something goes wrong",
+    "industry": "Healthcare",
+    "year": "2026",
+    "summary": "A concept for a doctor booking app. It covers six main screens, six things that can go wrong, and a mirrored Arabic layout.",
+    "tags": [
+      "UX/UI design",
+      "Mobile app",
+      "Design system"
+    ],
+    "cats": [
+      "product"
+    ],
+    "colors": {
+      "a": "#1A6B5C",
+      "b": "#1F2937",
+      "base": "#E8F1EF"
+    },
+    "image": "images/osvela-preview-image.png",
+    "featured": false,
+    "case": {
+      "enabled": true,
+      "role": "Product designer",
+      "sub": "A concept app for finding, booking and paying for a doctor's visit, designed for people in India and the UAE.",
+      "badge": "",
+      "liveLabel": "",
+      "liveUrl": "",
+      "quote": {
+        "text": "",
+        "by": ""
+      },
+      "gallery": [
+        {
+          "label": "Screens",
+          "caption": "Home, search results and a doctor's profile. All names, prices and reviews are sample data.",
+          "image": "images/osvela-case-screens.png",
+          "a": "#E8F1EF",
+          "b": "#CFE0DC"
+        },
+        {
+          "label": "Logo",
+          "caption": "The Osvela logo, its colour versions and the app icon.",
+          "image": "images/osvela-case-logo.png",
+          "a": "#E8F1EF",
+          "b": "#CFE0DC"
+        }
+      ],
+      "summary": [
+        {
+          "label": "Problem",
+          "text": "Booking a doctor asks people to trust a stranger, share health details and pay, often while they are worried. A failed booking can delay care."
+        },
+        {
+          "label": "My role",
+          "text": "Product designer, on a design exercise for a healthcare company. I made the wireframes, style guide and design direction, and used Claude to develop the logo, high-fidelity screens, error states and copy from them."
+        },
+        {
+          "label": "Key decision",
+          "text": "Design the six failures as carefully as the six main screens."
+        },
+        {
+          "label": "Status",
+          "text": "Concept project that began as a design exercise. It has not been built, released or tested with users."
+        }
+      ],
+      "brief": {
+        "lead": "How do you make booking a doctor feel safe, even when it doesn't go to plan?",
+        "text": "The flow runs from opening the app to a confirmed appointment. It had to feel natural the first time and quick after that.\n\nIt had to:\n1. Help people who know their symptom, but not which doctor they need.\n2. Show why a doctor can be trusted.\n3. Make the full price clear before payment.\n4. Offer a way forward whenever something fails."
+      },
+      "process": {
+        "blocks": [
+          {
+            "heading": "01. Finding the worry at each stage",
+            "text": "I mapped five stages, from noticing a problem to waiting for the visit. Each has a different worry, so each screen has a different job.\n\nThis map is based on my own assumptions, not interviews.",
+            "image": "images/osvela-case-journey.png",
+            "caption": "An assumption map: what someone may be thinking, and how the design responds."
+          },
+          {
+            "heading": "02. Giving every failure a way back",
+            "text": "The main path has six steps. Below it are the points where it can break: no results, a slot taken by someone else, a failed payment, a cancelled visit, a timeout or a lost connection.\n\nEach one leads back to a useful step, so nobody has to start again.",
+            "image": "images/osvela-case-flow.png",
+            "caption": "The main path, what can go wrong, and where each problem leads."
+          },
+          {
+            "heading": "03. From wireframe to useful cards",
+            "text": "My wireframe set the structure: search, filter chips and a list of cards. The cards only had a name and a clinic, which isn't enough to choose a doctor.\n\nThe final card adds speciality, experience, rating, languages, price, distance and the next free time, always in the same order.",
+            "image": "images/osvela-case-wireframe.png",
+            "caption": "The same structure, before and after adding the facts people need."
+          },
+          {
+            "heading": "04. Showing trust before asking for a decision",
+            "text": "The home screen puts the next visit first, then offers a clinic or video visit. Search accepts a symptom such as \"knee pain\", not only a speciality.\n\nOn the profile, the licence check sits above the description, because it matters more than how a doctor describes themselves.",
+            "image": "images/osvela-case-screens.png",
+            "caption": "Home, search results and profile."
+          },
+          {
+            "heading": "05. Removing surprises from payment",
+            "text": "Booked times stay visible but clearly closed, so people can see how busy a day is. The time zone sits beside the times.\n\nThe payment screen shows every fee, how long the slot is held and the last moment to cancel for free. The confirmation then explains what to bring.",
+            "image": "images/osvela-case-booking.png",
+            "caption": "Choosing a time, paying and confirming."
+          },
+          {
+            "heading": "06. Explaining problems calmly",
+            "text": "Each message says what happened, what it means for the booking and what to do next. None of them blame the person.\n\nWhen no doctor matches, the screen suggests the smallest change that brings results. When a payment fails, the slot is still held.",
+            "image": "images/osvela-case-errors.png",
+            "caption": "No results, a slot just taken and a failed payment."
+          },
+          {
+            "heading": "07. Protecting the booking and the money",
+            "text": "If the connection drops during payment, the app can't know straight away whether it worked. So it says that, and checks before anyone pays again.\n\nIf a doctor cancels, the choices are a new time, another doctor or a full refund.",
+            "image": "images/osvela-case-recovery.png",
+            "caption": "A lost connection, a cancelled visit and a session timeout."
+          },
+          {
+            "heading": "08. Preparing for other languages",
+            "text": "In Arabic the whole layout mirrors, including the calendar and back arrow, while the times still read left to right. Time zone and currency change too.\n\nI also made the English text about 30% longer on every screen. Nothing was cut off sideways, and longer screens scroll.",
+            "image": "images/osvela-case-arabic.png",
+            "caption": "The same screen in English and Arabic."
+          },
+          {
+            "heading": "09. Fixing contrast in my own style guide",
+            "text": "Three of my original colours fell short of the 4.5:1 minimum for text. The placeholder grey measured 2.2:1, the secondary grey 4:1 and the error red 4.1:1.\n\nOne darker grey now replaces both greys, and the red is darker too. Both measure 5.4:1. Buttons, chips and time slots are at least 44px tall.",
+            "image": "images/osvela-case-design-system.png",
+            "caption": "Colours with measured contrast, type, icons and component states."
+          }
+        ]
+      },
+      "challenge": {
+        "text": "",
+        "image": "",
+        "caption": ""
+      },
+      "stats": [],
+      "questions": [],
+      "insights": [],
+      "identity": {
+        "text": "",
+        "image": "",
+        "caption": ""
+      },
+      "identityExtras": [],
+      "website": {
+        "intro": ""
+      },
+      "slides": [
+        {
+          "heading": "A mark for the name",
+          "text": "The mark is an O with one place held open. The gold dot is the appointment saved for you.\n\nIt uses the app's own green and gold, and stays clear at app icon size. There is a white version for dark backgrounds and a single-colour version.",
+          "image": "images/osvela-case-logo.png",
+          "caption": "The logo, its colour versions and the app icon."
+        }
+      ],
+      "campaign": {
+        "intro": "",
+        "caption": ""
+      },
+      "posts": [],
+      "outcomes": [
+        {
+          "title": "Six main screens",
+          "text": "From the home screen to a confirmed appointment."
+        },
+        {
+          "title": "Six recovery screens",
+          "text": "Every failure has at least one clear next step."
+        },
+        {
+          "title": "Ready for two directions",
+          "text": "One layout that works left to right and right to left."
+        }
+      ],
+      "closing": {
+        "text": "This project taught me that the screens nobody wants to see deserve the most care. A failed payment is a small error in most apps, but here it can mean missing a doctor.\n\nNext, I would test the booking flow with five people, starting with the payment failure and lost connection screens.",
+        "ctaLabel": "",
+        "ctaUrl": ""
+      }
+    }
+  },
+  {
     "id": "ottam-app",
     "client": "Ottam app",
     "title": "One app for a runner's plan, coach and squad",
